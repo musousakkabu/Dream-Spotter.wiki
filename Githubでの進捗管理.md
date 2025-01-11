@@ -14,3 +14,7 @@ developブランチにfeature-作業内容名でブランチを切る<br>
 #1はProjectsにおける自分のタスクの番号を割り当てる<br>
 こうすることで、それぞれのタスクにおける進捗がわかりやすい<br>
 ![image](https://github.com/user-attachments/assets/d844a706-ae0d-439c-a112-fa3cdf0fdcbd)<br>
+<br><br>
+## 必須ではない
+また、commitする際にsummaryに　#1などタスク番号を追加すると、タスクに作業履歴などが残る。<br>
+![image](https://github.com/user-attachments/assets/9792ba80-b71c-4bf5-a6de-4d49ab8de8da)
