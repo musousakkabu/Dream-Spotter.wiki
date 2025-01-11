@@ -17,4 +17,5 @@ developブランチにfeature-作業内容名でブランチを切る<br>
 <br><br>
 ## 必須ではない
 また、commitする際にsummaryに　#1などタスク番号を追加すると、タスクに作業履歴などが残る。<br>
-![image](https://github.com/user-attachments/assets/9792ba80-b71c-4bf5-a6de-4d49ab8de8da)
+![image](https://github.com/user-attachments/assets/9792ba80-b71c-4bf5-a6de-4d49ab8de8da)<br>
+![image](https://github.com/user-attachments/assets/3272385c-9860-44e9-a023-70c124008d91)
